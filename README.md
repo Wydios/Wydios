@@ -44,3 +44,4 @@ I am ${age} years old. You can follow me on my socials ➜
 • Twitch: ${socials.twitch}
 • TikTok: ${socials.tiktok}
 • Discord Server: ${socials.discord}`);
+```
