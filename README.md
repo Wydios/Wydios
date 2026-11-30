@@ -10,12 +10,14 @@ type AboutInfo = {
     name: string;
     user: string;
     age: number;
+    country: string;
     socials: SocialLinks;
 };
 
 function About(): AboutInfo {
     const name = "Fabian";
     const user = "Wydios";
+    const country = "Germany";
     let age = 18;
     const today = new Date();
 
@@ -34,11 +36,11 @@ function About(): AboutInfo {
         discord: "https://discord.gg/7ngxfFYxY4"
     };
 
-    return { name, user, age, socials };
+    return { name, user, age, country, socials };
 };
 
-const { name, user, age, socials } = About();
-console.log(`Hello, I am ${user}, a German guy. My real name is ${name},
+const { name, user, age, country, socials } = About();
+console.log(`Hello, I am ${user}, a ${country} guy. My real name is ${name},
 I am ${age} years old. You can follow me on my socials ➜
 • YouTube: ${socials.youtube}
 • Twitch: ${socials.twitch}
